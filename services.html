@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our comprehensive dental services — from general dentistry and cosmetic treatments to dental implants and pediatric care at Saraswati Dental Clinic, Lucknow.">
+  <title>Our Services — Saraswati Dental Clinic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="mainHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2C14.5 2 12 4.5 11 7C10 9.5 10 12 10.5 14.5C11 17 12 19.5 13 22C14 24.5 15 27 15.5 29C16 31 16 32.5 17 33.5C17.5 34 18 34 18 34C18 34 18.5 34 19 33.5C20 32.5 20 31 20.5 29C21 27 22 24.5 23 22C24 19.5 25 17 25.5 14.5C26 12 26 9.5 25 7C24 4.5 21.5 2 18 2ZM18 12C16.34 12 15 10.66 15 9C15 7.34 16.34 6 18 6C19.66 6 21 7.34 21 9C21 10.66 19.66 12 18 12Z"/>
+        </svg>
+        <span class="logo-text">Saraswati Dental</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+    </div>
+  </div>
+
+  <!-- ========== BOOKING MODAL ========== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3>Book an Appointment</h3>
+      <p class="modal-subtitle">We'll confirm your slot within 2 hours.</p>
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="modalName">Full Name *</label>
+          <input type="text" id="modalName" placeholder="Your full name" required>
+          <span class="form-error-text">Please enter your name</span>
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone *</label>
+          <input type="tel" id="modalPhone" placeholder="+91 XXXXX XXXXX" required>
+          <span class="form-error-text">Please enter your phone number</span>
+        </div>
+        <div class="form-group">
+          <label for="modalTreatment">Treatment</label>
+          <select id="modalTreatment">
+            <option value="">Select a treatment</option>
+            <option value="General Dentistry">General Dentistry</option>
+            <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+            <option value="Root Canal Treatment">Root Canal Treatment</option>
+            <option value="Dental Implants">Dental Implants</option>
+            <option value="Braces & Aligners">Braces & Aligners</option>
+            <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modalDate">Preferred Date</label>
+            <input type="date" id="modalDate">
+          </div>
+          <div class="form-group">
+            <label for="modalTime">Preferred Time</label>
+            <select id="modalTime">
+              <option value="">Select time</option>
+              <option value="Morning">Morning</option>
+              <option value="Afternoon">Afternoon</option>
+              <option value="Evening">Evening</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modalMessage">Message</label>
+          <textarea id="modalMessage" placeholder="Tell us about your concern..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Request Appointment</button>
+      </form>
+      <div class="modal-success" style="display:none;">
+        <div class="success-icon">✓</div>
+        <h3>Thank You, <span class="success-name"></span>!</h3>
+        <p>We'll confirm your slot within 2 hours. Our team will call you shortly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="page-hero-content">
+      <h1>Our Services</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>Services</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE 1: General Dentistry ========== -->
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-block">
+        <div class="service-image fade-in-left">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=80" alt="General Dentistry" loading="lazy">
+        </div>
+        <div class="service-info fade-in-right">
+          <span class="service-number">01</span>
+          <h2>General Dentistry</h2>
+          <p>Our general dentistry services form the foundation of excellent oral health. From comprehensive dental examinations to professional cleanings, we ensure your teeth and gums stay in top condition year-round. Using advanced digital imaging, we detect issues early and create preventive care plans tailored specifically to your needs.</p>
+          <ul class="service-treatments">
+            <li><span class="treat-icon">✦</span> Comprehensive Dental Check-ups & X-rays</li>
+            <li><span class="treat-icon">✦</span> Professional Teeth Cleaning & Scaling</li>
+            <li><span class="treat-icon">✦</span> Tooth Fillings & Restorations</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE 2: Cosmetic Dentistry ========== -->
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-block">
+        <div class="service-image fade-in-right">
+          <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=700&q=80" alt="Cosmetic Dentistry" loading="lazy">
+        </div>
+        <div class="service-info fade-in-left">
+          <span class="service-number">02</span>
+          <h2>Cosmetic Dentistry</h2>
+          <p>Transform your smile with our premium cosmetic dentistry services. Whether you're looking to brighten your teeth, fix chips and gaps, or achieve a complete smile makeover, our aesthetic specialists use the latest techniques and materials to deliver results that look stunningly natural and last for years.</p>
+          <ul class="service-treatments">
+            <li><span class="treat-icon">✦</span> Professional Teeth Whitening (Laser & Custom Trays)</li>
+            <li><span class="treat-icon">✦</span> Porcelain Veneers & Dental Bonding</li>
+            <li><span class="treat-icon">✦</span> Complete Smile Makeovers</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE 3: Root Canal ========== -->
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-block">
+        <div class="service-image fade-in-left">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=700&q=80" alt="Root Canal Treatment" loading="lazy">
+        </div>
+        <div class="service-info fade-in-right">
+          <span class="service-number">03</span>
+          <h2>Root Canal Treatment</h2>
+          <p>Say goodbye to the fear of root canals. Our endodontic specialists use rotary instrumentation and apex locators to perform painless, precise root canal treatments. With modern anaesthesia and single-sitting options available, we save damaged teeth efficiently while keeping you completely comfortable throughout.</p>
+          <ul class="service-treatments">
+            <li><span class="treat-icon">✦</span> Single-Sitting Painless Root Canals</li>
+            <li><span class="treat-icon">✦</span> Retreatment of Failed Root Canals</li>
+            <li><span class="treat-icon">✦</span> Crown Placement & Post-RCT Restoration</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE 4: Dental Implants ========== -->
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-block">
+        <div class="service-image fade-in-right">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80" alt="Dental Implants" loading="lazy">
+        </div>
+        <div class="service-info fade-in-left">
+          <span class="service-number">04</span>
+          <h2>Dental Implants</h2>
+          <p>Dental implants are the gold standard for replacing missing teeth. Our implantologist uses 3D imaging and guided surgical techniques to place titanium implants with exceptional precision. The result is a permanent, natural-looking tooth replacement that functions and feels exactly like your own teeth — built to last a lifetime.</p>
+          <ul class="service-treatments">
+            <li><span class="treat-icon">✦</span> Single Tooth & Multiple Tooth Implants</li>
+            <li><span class="treat-icon">✦</span> Full Arch (All-on-4) Implant Rehabilitation</li>
+            <li><span class="treat-icon">✦</span> Implant-Supported Dentures & Bridges</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE 5: Braces & Aligners ========== -->
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-block">
+        <div class="service-image fade-in-left">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Braces & Aligners" loading="lazy">
+        </div>
+        <div class="service-info fade-in-right">
+          <span class="service-number">05</span>
+          <h2>Braces & Aligners</h2>
+          <p>Achieve a perfectly aligned smile at any age. Our orthodontic specialist offers a full range of braces — from traditional metal brackets to discreet ceramic and invisible aligner options. Using digital treatment planning, we design your smile transformation from start to finish with predictable, beautiful results.</p>
+          <ul class="service-treatments">
+            <li><span class="treat-icon">✦</span> Metal, Ceramic & Self-Ligating Braces</li>
+            <li><span class="treat-icon">✦</span> Clear Aligners (Invisalign-type)</li>
+            <li><span class="treat-icon">✦</span> Retainers & Post-Orthodontic Care</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE 6: Pediatric Dentistry ========== -->
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-block">
+        <div class="service-image fade-in-right">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Pediatric Dentistry" loading="lazy">
+        </div>
+        <div class="service-info fade-in-left">
+          <span class="service-number">06</span>
+          <h2>Pediatric Dentistry</h2>
+          <p>Children deserve gentle, specialized dental care that sets them up for a lifetime of healthy habits. Our pediatric dentist creates a fun, stress-free environment where kids feel safe. From first dental visits to fluoride treatments and habit counselling, we make sure your child's dental journey starts on the right note.</p>
+          <ul class="service-treatments">
+            <li><span class="treat-icon">✦</span> Child-Friendly Dental Exams & Cleanings</li>
+            <li><span class="treat-icon">✦</span> Fluoride Application & Pit-Fissure Sealants</li>
+            <li><span class="treat-icon">✦</span> Space Maintainers & Habit-Breaking Appliances</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING TRANSPARENCY ========== -->
+  <section class="pricing-block section-padding">
+    <div class="container text-center">
+      <span class="gold-label">Pricing</span>
+      <h2 class="section-heading">Clear Pricing, No Surprises</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card fade-in">
+          <div class="price-icon">🩺</div>
+          <h3>Consultation</h3>
+          <p>Your first visit is complimentary. We examine, diagnose, and discuss your treatment options — no obligation, no pressure.</p>
+        </div>
+        <div class="pricing-card fade-in">
+          <div class="price-icon">📋</div>
+          <h3>Treatment Pricing</h3>
+          <p>Every treatment is priced transparently after diagnosis. You'll receive a detailed cost breakdown before any procedure begins.</p>
+        </div>
+        <div class="pricing-card fade-in">
+          <div class="price-icon">💳</div>
+          <h3>Flexible Payment</h3>
+          <p>We accept cash, cards, UPI, and offer flexible EMI options. Insurance claims assistance is also available for eligible plans.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ACCORDION ========== -->
+  <section class="faq-section section-padding">
+    <div class="container text-center">
+      <span class="gold-label">FAQs</span>
+      <h2 class="section-heading">Common Questions About Our Treatments</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            Is root canal treatment painful?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Not at all. With modern anaesthesia and rotary instruments, root canal treatment at Saraswati Dental is virtually painless. Most patients compare the experience to getting a simple filling. We also offer sedation options for anxious patients to ensure complete comfort throughout the procedure.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            How long do dental implants last?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">With proper care and regular dental check-ups, dental implants can last a lifetime. The titanium post that is surgically placed in your jawbone integrates permanently with the bone. The crown on top typically lasts 10–15 years before it may need replacement due to normal wear, but the implant itself is designed to be a permanent solution.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Are braces suitable for adults?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Absolutely! There's no age limit for orthodontic treatment. In fact, a growing number of our patients are adults seeking straighter smiles. We offer discreet options like ceramic braces and clear aligners so you can straighten your teeth without compromising your appearance during treatment.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            How often should I visit the dentist for a check-up?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">We recommend visiting your dentist every 6 months for a routine check-up and professional cleaning. Regular visits help detect potential issues early — like cavities, gum disease, or oral lesions — before they become serious (and expensive) problems. Prevention is always better than cure.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What's the difference between teeth whitening at home and at the clinic?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Professional in-clinic whitening uses higher concentrations of whitening agents combined with LED or laser activation, delivering faster and more dramatic results in a single session. At-home methods — like whitening strips or charcoal toothpaste — are milder and take weeks to show modest results, with less predictability and potential for uneven whitening.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            At what age should I bring my child for their first dental visit?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">The Indian Dental Association recommends a child's first dental visit by their first birthday or within six months of their first tooth erupting. Early visits help us monitor development, apply preventive treatments like fluoride, and — most importantly — help your child build a positive association with dental care from the start.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BAND ========== -->
+  <section class="cta-band">
+    <div class="container">
+      <div class="cta-band-content fade-in">
+        <h2>Not Sure Which Treatment Is Right for You?</h2>
+        <p>Let our specialists guide you. Your first consultation is completely free.</p>
+        <a href="#" class="btn btn-navy btn-open-modal">Book a Free Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand" data-config="footerBrand">Saraswati Dental Clinic</span>
+          <p><span data-config="tagline">Precision Dentistry. Genuine Care.</span></p>
+          <p style="margin-top: 8px;">Lucknow's trusted destination for advanced, patient-first dental care since 2010.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">General Dentistry</a></li>
+            <li><a href="services.html">Cosmetic Dentistry</a></li>
+            <li><a href="services.html">Root Canal Treatment</a></li>
+            <li><a href="services.html">Dental Implants</a></li>
+            <li><a href="services.html">Braces & Aligners</a></li>
+            <li><a href="services.html">Pediatric Dentistry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📍</span>
+            <span data-config="address">456, Gomti Nagar, Lucknow, Uttar Pradesh - 226010</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📞</span>
+            <a href="#" data-config-href="phone"><span data-config="phone">+91-XXXXXXXXXX</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">✉️</span>
+            <a href="#" data-config-href="email"><span data-config="email">hello@saraswatidental.in</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">💬</span>
+            <span>WhatsApp: <span data-config="phone">+91-XXXXXXXXXX</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-config="businessName">Saraswati Dental Clinic</span>. All rights reserved.</span>
+        <span>Designed by <a href="https://vixel.in" target="_blank" rel="noopener">Vixel.in</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

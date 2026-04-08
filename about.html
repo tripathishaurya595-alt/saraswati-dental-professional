@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Saraswati Dental Clinic — 15 years of trusted dental excellence in Lucknow. Meet our specialist team and explore our clinic.">
+  <title>About Us — Saraswati Dental Clinic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="mainHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2C14.5 2 12 4.5 11 7C10 9.5 10 12 10.5 14.5C11 17 12 19.5 13 22C14 24.5 15 27 15.5 29C16 31 16 32.5 17 33.5C17.5 34 18 34 18 34C18 34 18.5 34 19 33.5C20 32.5 20 31 20.5 29C21 27 22 24.5 23 22C24 19.5 25 17 25.5 14.5C26 12 26 9.5 25 7C24 4.5 21.5 2 18 2ZM18 12C16.34 12 15 10.66 15 9C15 7.34 16.34 6 18 6C19.66 6 21 7.34 21 9C21 10.66 19.66 12 18 12Z"/>
+        </svg>
+        <span class="logo-text">Saraswati Dental</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+    </div>
+  </div>
+
+  <!-- ========== BOOKING MODAL ========== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3>Book an Appointment</h3>
+      <p class="modal-subtitle">We'll confirm your slot within 2 hours.</p>
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="modalName">Full Name *</label>
+          <input type="text" id="modalName" placeholder="Your full name" required>
+          <span class="form-error-text">Please enter your name</span>
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone *</label>
+          <input type="tel" id="modalPhone" placeholder="+91 XXXXX XXXXX" required>
+          <span class="form-error-text">Please enter your phone number</span>
+        </div>
+        <div class="form-group">
+          <label for="modalTreatment">Treatment</label>
+          <select id="modalTreatment">
+            <option value="">Select a treatment</option>
+            <option value="General Dentistry">General Dentistry</option>
+            <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+            <option value="Root Canal Treatment">Root Canal Treatment</option>
+            <option value="Dental Implants">Dental Implants</option>
+            <option value="Braces & Aligners">Braces & Aligners</option>
+            <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modalDate">Preferred Date</label>
+            <input type="date" id="modalDate">
+          </div>
+          <div class="form-group">
+            <label for="modalTime">Preferred Time</label>
+            <select id="modalTime">
+              <option value="">Select time</option>
+              <option value="Morning">Morning</option>
+              <option value="Afternoon">Afternoon</option>
+              <option value="Evening">Evening</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modalMessage">Message</label>
+          <textarea id="modalMessage" placeholder="Tell us about your concern..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Request Appointment</button>
+      </form>
+      <div class="modal-success" style="display:none;">
+        <div class="success-icon">✓</div>
+        <h3>Thank You, <span class="success-name"></span>!</h3>
+        <p>We'll confirm your slot within 2 hours. Our team will call you shortly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="page-hero-content">
+      <h1>About Us</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>About</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OUR STORY ========== -->
+  <section class="our-story section-padding">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text fade-in-left">
+          <span class="gold-label">Our Story</span>
+          <h2 class="section-heading">15 Years of Trusted Dental Excellence in Lucknow</h2>
+          <p>Saraswati Dental Clinic was founded in 2010 by <span data-config="leadDoctor">Dr. Priya Srivastava</span>, with a simple yet powerful vision: to bring world-class dental care to the heart of Lucknow, without compromise. What started as a small two-chair practice in Gomti Nagar has grown into one of the city's most trusted dental destinations.</p>
+          <p>Over the past 15 years, we've treated more than 12,000 patients — from routine cleanings to complex implant surgeries. Every treatment at our clinic begins with a genuine conversation, because we believe that understanding your needs is just as important as addressing them.</p>
+          <p>Today, Saraswati Dental stands as a beacon of clinical excellence, equipped with the latest digital imaging systems, sterilisation protocols that exceed international standards, and a team of specialists who are as compassionate as they are skilled. We don't just fix teeth — we build lasting relationships with the families of Lucknow.</p>
+        </div>
+        <div class="story-image fade-in-right">
+          <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=800&q=80" alt="Saraswati Dental Clinic interior" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS BAR ========== -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item fade-in">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+        <div class="stat-item fade-in">
+          <span class="stat-number">12,000+</span>
+          <span class="stat-label">Patients Treated</span>
+        </div>
+        <div class="stat-item fade-in">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Specialisations</span>
+        </div>
+        <div class="stat-item fade-in">
+          <span class="stat-number">4.9★</span>
+          <span class="stat-label">Google Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OUR VALUES ========== -->
+  <section class="values-section section-padding">
+    <div class="container text-center">
+      <span class="gold-label">What We Stand For</span>
+      <h2 class="section-heading">Our Core Values</h2>
+      <div class="values-grid">
+        <div class="value-card fade-in">
+          <span class="value-icon">🏆</span>
+          <h3>Clinical Excellence</h3>
+          <p>We stay at the forefront of dental science, investing in advanced technology, continuous learning, and evidence-based treatment protocols to deliver the highest standard of care.</p>
+        </div>
+        <div class="value-card fade-in">
+          <span class="value-icon">💛</span>
+          <h3>Patient Comfort</h3>
+          <p>From our calming clinic ambience to our gentle treatment approach, every detail is designed to put you at ease. We listen before we treat, and your comfort is always our priority.</p>
+        </div>
+        <div class="value-card fade-in">
+          <span class="value-icon">🤝</span>
+          <h3>Complete Transparency</h3>
+          <p>No surprise bills, no hidden fees. We explain every step of your treatment plan, provide clear pricing upfront, and empower you to make informed decisions about your dental health.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DOCTOR TEAM ========== -->
+  <section class="team-section section-padding">
+    <div class="container text-center">
+      <span class="gold-label">Our Team</span>
+      <h2 class="section-heading">Meet Our Specialists</h2>
+      <div class="team-grid">
+        <div class="doctor-card fade-in">
+          <span class="card-badge">Lead Dentist</span>
+          <div class="card-photo">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=80" alt="Dr. Priya Srivastava" loading="lazy">
+          </div>
+          <div class="card-info">
+            <h3 data-config="leadDoctor">Dr. Priya Srivastava</h3>
+            <span class="card-qual" data-config="leadDoctorQual">BDS, MDS – Prosthodontics</span>
+            <span class="card-spec">Implants & Prosthetics</span>
+            <p class="card-quote">"Every smile tells a story. My job is to make yours confident."</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="card-photo">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&q=80" alt="Dr. Aakash Gupta" loading="lazy">
+          </div>
+          <div class="card-info">
+            <h3>Dr. Aakash Gupta</h3>
+            <span class="card-qual">BDS, MDS – Endodontics</span>
+            <span class="card-spec">Root Canal Specialist</span>
+            <p class="card-quote">"Precision and patience — that's how we save teeth."</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="card-photo">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964c56a?auto=format&fit=crop&w=400&q=80" alt="Dr. Neha Sharma" loading="lazy">
+          </div>
+          <div class="card-info">
+            <h3>Dr. Neha Sharma</h3>
+            <span class="card-qual">BDS, MDS – Orthodontics</span>
+            <span class="card-spec">Braces & Aligners</span>
+            <p class="card-quote">"Straight teeth, genuine smiles — that's my mission."</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="card-photo">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=400&q=80" alt="Dr. Vikram Singh" loading="lazy">
+          </div>
+          <div class="card-info">
+            <h3>Dr. Vikram Singh</h3>
+            <span class="card-qual">BDS – Pediatric Dentistry</span>
+            <span class="card-spec">Children's Dental Care</span>
+            <p class="card-quote">"Making dentistry fun for kids is an art I love."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CLINIC GALLERY ========== -->
+  <section class="clinic-gallery section-padding">
+    <div class="container text-center">
+      <span class="gold-label">Our Space</span>
+      <h2 class="section-heading">Step Inside Our Clinic</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&q=80" alt="Dental clinic reception" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Treatment room" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80" alt="Modern equipment" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80" alt="Sterilization area" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80" alt="Waiting lounge" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BAND ========== -->
+  <section class="cta-band">
+    <div class="container">
+      <div class="cta-band-content fade-in">
+        <h2>Experience the Difference. Book Your First Visit Today.</h2>
+        <p>Join thousands of families who trust Saraswati Dental for their dental care.</p>
+        <a href="#" class="btn btn-navy btn-open-modal">Book Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand" data-config="footerBrand">Saraswati Dental Clinic</span>
+          <p><span data-config="tagline">Precision Dentistry. Genuine Care.</span></p>
+          <p style="margin-top: 8px;">Lucknow's trusted destination for advanced, patient-first dental care since 2010.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">General Dentistry</a></li>
+            <li><a href="services.html">Cosmetic Dentistry</a></li>
+            <li><a href="services.html">Root Canal Treatment</a></li>
+            <li><a href="services.html">Dental Implants</a></li>
+            <li><a href="services.html">Braces & Aligners</a></li>
+            <li><a href="services.html">Pediatric Dentistry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📍</span>
+            <span data-config="address">456, Gomti Nagar, Lucknow, Uttar Pradesh - 226010</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📞</span>
+            <a href="#" data-config-href="phone"><span data-config="phone">+91-XXXXXXXXXX</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">✉️</span>
+            <a href="#" data-config-href="email"><span data-config="email">hello@saraswatidental.in</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">💬</span>
+            <span>WhatsApp: <span data-config="phone">+91-XXXXXXXXXX</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-config="businessName">Saraswati Dental Clinic</span>. All rights reserved.</span>
+        <span>Designed by <a href="https://vixel.in" target="_blank" rel="noopener">Vixel.in</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

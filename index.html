@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saraswati Dental Clinic — Lucknow's premier dental clinic offering advanced dentistry with genuine care. Book your appointment today.">
+  <title>Saraswati Dental Clinic — Precision Dentistry. Genuine Care.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="mainHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2C14.5 2 12 4.5 11 7C10 9.5 10 12 10.5 14.5C11 17 12 19.5 13 22C14 24.5 15 27 15.5 29C16 31 16 32.5 17 33.5C17.5 34 18 34 18 34C18 34 18.5 34 19 33.5C20 32.5 20 31 20.5 29C21 27 22 24.5 23 22C24 19.5 25 17 25.5 14.5C26 12 26 9.5 25 7C24 4.5 21.5 2 18 2ZM18 12C16.34 12 15 10.66 15 9C15 7.34 16.34 6 18 6C19.66 6 21 7.34 21 9C21 10.66 19.66 12 18 12Z"/>
+        </svg>
+        <span class="logo-text">Saraswati Dental</span>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+    </div>
+  </div>
+
+  <!-- ========== BOOKING MODAL ========== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3>Book an Appointment</h3>
+      <p class="modal-subtitle">We'll confirm your slot within 2 hours.</p>
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="modalName">Full Name *</label>
+          <input type="text" id="modalName" placeholder="Your full name" required>
+          <span class="form-error-text">Please enter your name</span>
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone *</label>
+          <input type="tel" id="modalPhone" placeholder="+91 XXXXX XXXXX" required>
+          <span class="form-error-text">Please enter your phone number</span>
+        </div>
+        <div class="form-group">
+          <label for="modalTreatment">Treatment</label>
+          <select id="modalTreatment">
+            <option value="">Select a treatment</option>
+            <option value="General Dentistry">General Dentistry</option>
+            <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+            <option value="Root Canal Treatment">Root Canal Treatment</option>
+            <option value="Dental Implants">Dental Implants</option>
+            <option value="Braces & Aligners">Braces & Aligners</option>
+            <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modalDate">Preferred Date</label>
+            <input type="date" id="modalDate">
+          </div>
+          <div class="form-group">
+            <label for="modalTime">Preferred Time</label>
+            <select id="modalTime">
+              <option value="">Select time</option>
+              <option value="Morning">Morning</option>
+              <option value="Afternoon">Afternoon</option>
+              <option value="Evening">Evening</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modalMessage">Message</label>
+          <textarea id="modalMessage" placeholder="Tell us about your concern..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Request Appointment</button>
+      </form>
+      <div class="modal-success" style="display:none;">
+        <div class="success-icon">✓</div>
+        <h3>Thank You, <span class="success-name"></span>!</h3>
+        <p>We'll confirm your slot within 2 hours. Our team will call you shortly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" data-config-bg="heroImage"></div>
+    <div class="hero-content">
+      <span class="hero-label">✦ Lucknow's Premium Dental Clinic</span>
+      <h1>Your Most Confident Smile Starts Here.</h1>
+      <p class="hero-subtext">Advanced dentistry, delivered with genuine care. Trusted by thousands of families across Lucknow.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+        <a href="services.html" class="btn btn-outline-white">Explore Services</a>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+    </div>
+    <div class="stats-band">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item fade-in">
+            <span class="stat-number">15+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number">12,000+</span>
+            <span class="stat-label">Happy Patients</span>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number">4.9★</span>
+            <span class="stat-label">Google Rating</span>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Specialisations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SNAPSHOT ========== -->
+  <section class="about-snapshot section-padding" id="aboutSnapshot">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images fade-in-left">
+          <div class="img-tall">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&q=80" alt="Dental clinic interior" loading="lazy">
+          </div>
+          <div class="img-wide">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Dental treatment" loading="lazy">
+          </div>
+          <div class="img-wide">
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80" alt="Modern dental equipment" loading="lazy">
+          </div>
+        </div>
+        <div class="about-text fade-in-right">
+          <span class="gold-label">Who We Are</span>
+          <h2 class="section-heading">A Clinic Built Around You, Not Just Your Teeth.</h2>
+          <p>At Saraswati Dental Clinic, we believe the best dental care starts with listening. Every patient who walks through our doors in Lucknow receives a personalised treatment plan designed around their unique needs, comfort, and goals.</p>
+          <p>With over 15 years of clinical excellence, we combine cutting-edge digital diagnostics with a warm, family-friendly environment — because trust is the foundation of every great smile.</p>
+          <ul class="checklist">
+            <li><span class="check-icon">✓</span> Personalised Treatment Plans</li>
+            <li><span class="check-icon">✓</span> Digital Diagnostics</li>
+            <li><span class="check-icon">✓</span> Transparent Pricing</li>
+            <li><span class="check-icon">✓</span> Family-Friendly Environment</li>
+          </ul>
+          <a href="about.html" class="learn-more-link">Learn More About Us →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES PREVIEW ========== -->
+  <section class="services-preview section-padding" id="servicesPreview">
+    <div class="container text-center">
+      <span class="gold-label">What We Offer</span>
+      <h2 class="section-heading">Complete Dental Care Under One Roof</h2>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <span class="card-icon">🦷</span>
+          <h3>General Dentistry</h3>
+          <p>Comprehensive check-ups, cleanings, fillings, and preventive care to keep your smile healthy.</p>
+          <a href="services.html" class="learn-more-link">Learn More →</a>
+        </div>
+        <div class="service-card fade-in">
+          <span class="card-icon">✨</span>
+          <h3>Cosmetic Dentistry</h3>
+          <p>Teeth whitening, veneers, and smile makeovers designed to enhance your confidence.</p>
+          <a href="services.html" class="learn-more-link">Learn More →</a>
+        </div>
+        <div class="service-card fade-in">
+          <span class="card-icon">🔬</span>
+          <h3>Root Canal Treatment</h3>
+          <p>Painless, precision root canal therapy using the latest rotary endodontic systems.</p>
+          <a href="services.html" class="learn-more-link">Learn More →</a>
+        </div>
+        <div class="service-card fade-in">
+          <span class="card-icon">🏥</span>
+          <h3>Dental Implants</h3>
+          <p>Permanent tooth replacement solutions with natural-looking, long-lasting implants.</p>
+          <a href="services.html" class="learn-more-link">Learn More →</a>
+        </div>
+        <div class="service-card fade-in">
+          <span class="card-icon">😁</span>
+          <h3>Braces & Aligners</h3>
+          <p>Traditional braces and invisible aligners for a perfectly aligned, confident smile.</p>
+          <a href="services.html" class="learn-more-link">Learn More →</a>
+        </div>
+        <div class="service-card fade-in">
+          <span class="card-icon">👶</span>
+          <h3>Pediatric Dentistry</h3>
+          <p>Gentle, child-friendly dental care that sets kids up for a lifetime of healthy teeth.</p>
+          <a href="services.html" class="learn-more-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how-it-works section-padding" id="howItWorks">
+    <div class="container text-center">
+      <span class="gold-label">The Process</span>
+      <h2 class="section-heading">Your Journey to a Better Smile</h2>
+      <div class="steps-timeline">
+        <div class="step-item fade-in">
+          <span class="step-number">01</span>
+          <h3>Consultation</h3>
+          <p>A thorough discussion about your dental concerns, goals, and medical history.</p>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-number">02</span>
+          <h3>Diagnosis</h3>
+          <p>Advanced digital imaging and diagnostics to understand your dental health precisely.</p>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-number">03</span>
+          <h3>Treatment Plan</h3>
+          <p>A personalised, transparent treatment plan with clear timelines and pricing.</p>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-number">04</span>
+          <h3>Care & Follow-up</h3>
+          <p>Expert treatment delivery followed by dedicated post-care support and follow-ups.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LEAD DOCTOR ========== -->
+  <section class="doctor-feature section-padding" id="doctorFeature">
+    <div class="container">
+      <div class="doctor-grid">
+        <div class="doctor-text fade-in-left">
+          <span class="gold-label">Meet Your Doctor</span>
+          <h2 class="section-heading" data-config="leadDoctor">Dr. Priya Srivastava</h2>
+          <span class="doctor-qual" data-config="leadDoctorQual">BDS, MDS – Prosthodontics</span>
+          <p>With over 15 years of experience in advanced dental care, Dr. Srivastava brings precision, empathy, and a patient-first philosophy to every consultation at Saraswati Dental Clinic.</p>
+          <ul>
+            <li><span class="bullet-icon">◆</span> Fellowship in Aesthetic Dentistry (Mumbai)</li>
+            <li><span class="bullet-icon">◆</span> Certified Implantologist — Indian Dental Association</li>
+            <li><span class="bullet-icon">◆</span> Published researcher in prosthetic dental rehabilitation</li>
+            <li><span class="bullet-icon">◆</span> Patient-first approach with transparent communication</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-open-modal">Book with <span data-config="leadDoctor">Dr. Priya Srivastava</span> →</a>
+        </div>
+        <div class="doctor-image fade-in-right">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Priya Srivastava" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials section-padding" id="testimonials">
+    <div class="container text-center">
+      <span class="gold-label">Patient Stories</span>
+      <h2 class="section-heading white">What Our Patients Say</h2>
+      <div class="testimonial-carousel">
+        <div class="testimonial-track">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="quote">"I was terrified of root canals, but Dr. Srivastava made the entire process painless. The warmth and professionalism at Saraswati Dental is unmatched in Lucknow. I've been recommending them to everyone!"</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Ananya Mishra" loading="lazy">
+                <div class="testimonial-author-info">
+                  <span class="author-name">Ananya Mishra</span>
+                  <span class="author-detail">Root Canal Treatment • Gomti Nagar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="quote">"Got dental implants done here and the results are absolutely natural. The clinic is world-class — feels like being treated in a premium hospital. My smile has never been better, thank you!"</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Rajesh Verma" loading="lazy">
+                <div class="testimonial-author-info">
+                  <span class="author-name">Rajesh Verma</span>
+                  <span class="author-detail">Dental Implants • Hazratganj</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="quote">"Our whole family visits Saraswati Dental. My kids used to be scared of the dentist, but the team here is so gentle and patient that they actually look forward to their check-ups now!"</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80" alt="Kavita Pandey" loading="lazy">
+                <div class="testimonial-author-info">
+                  <span class="author-name">Kavita Pandey</span>
+                  <span class="author-detail">Family Dentistry • Indira Nagar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn carousel-prev" aria-label="Previous">‹</button>
+          <button class="carousel-btn carousel-next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GOOGLE REVIEW ========== -->
+  <section class="google-review section-padding" id="googleReview">
+    <div class="container text-center">
+      <div class="fade-in">
+        <div class="google-logo">
+          <svg viewBox="0 0 48 48" width="56" height="56"><path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"/><path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"/><path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"/><path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z"/></svg>
+        </div>
+        <div class="google-stars">★★★★★</div>
+        <h2 class="section-heading">We're Rated 4.9 on Google</h2>
+        <p class="section-subtext centered">Join thousands of satisfied patients who trust <span data-config="businessName">Saraswati Dental Clinic</span>.</p>
+        <div class="google-buttons" style="margin-top: 28px;">
+          <a href="#" class="btn btn-outline-navy" data-config-href="googleReview">Read Reviews</a>
+          <a href="#" class="btn btn-gold" data-config-href="googleReview">Leave a Review</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG PREVIEW ========== -->
+  <section class="blog-preview section-padding" id="blogPreview">
+    <div class="container">
+      <div class="text-center">
+        <span class="gold-label">From Our Blog</span>
+        <h2 class="section-heading">Dental Tips & Patient Guides</h2>
+      </div>
+      <div class="blog-grid">
+        <a href="blog-post-1.html" class="blog-card fade-in">
+          <div class="blog-card-image">
+            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=80" alt="Root canal signs" loading="lazy">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Patient Guide</span>
+            <h3>5 Signs You Need a Root Canal (And What to Expect)</h3>
+            <span class="blog-date">March 28, 2026</span>
+            <p class="blog-excerpt">Persistent tooth pain can signal something deeper. Learn the key warning signs that indicate you might need a root canal — and why early treatment matters.</p>
+            <span class="learn-more-link">Read Article →</span>
+          </div>
+        </a>
+        <a href="blog-post-2.html" class="blog-card fade-in">
+          <div class="blog-card-image">
+            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=600&q=80" alt="Teeth whitening" loading="lazy">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Cosmetic Dentistry</span>
+            <h3>Teeth Whitening at Home vs. Clinic: What Actually Works</h3>
+            <span class="blog-date">March 15, 2026</span>
+            <p class="blog-excerpt">From baking soda hacks to professional laser whitening — we compare DIY methods with in-clinic treatments to help you decide what's best for your smile.</p>
+            <span class="learn-more-link">Read Article →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BAND ========== -->
+  <section class="cta-band" id="ctaBand">
+    <div class="container">
+      <div class="cta-band-content fade-in">
+        <h2>Ready to Transform Your Smile?</h2>
+        <p>Take the first step toward a healthier, more confident smile today.</p>
+        <a href="#" class="btn btn-navy btn-open-modal">Book Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand" data-config="footerBrand">Saraswati Dental Clinic</span>
+          <p><span data-config="tagline">Precision Dentistry. Genuine Care.</span></p>
+          <p style="margin-top: 8px;">Lucknow's trusted destination for advanced, patient-first dental care since 2010.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">General Dentistry</a></li>
+            <li><a href="services.html">Cosmetic Dentistry</a></li>
+            <li><a href="services.html">Root Canal Treatment</a></li>
+            <li><a href="services.html">Dental Implants</a></li>
+            <li><a href="services.html">Braces & Aligners</a></li>
+            <li><a href="services.html">Pediatric Dentistry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📍</span>
+            <span data-config="address">456, Gomti Nagar, Lucknow, Uttar Pradesh - 226010</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📞</span>
+            <a href="#" data-config-href="phone"><span data-config="phone">+91-XXXXXXXXXX</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">✉️</span>
+            <a href="#" data-config-href="email"><span data-config="email">hello@saraswatidental.in</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">💬</span>
+            <span>WhatsApp: <span data-config="phone">+91-XXXXXXXXXX</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-config="businessName">Saraswati Dental Clinic</span>. All rights reserved.</span>
+        <span>Designed by <a href="https://vixel.in" target="_blank" rel="noopener">Vixel.in</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

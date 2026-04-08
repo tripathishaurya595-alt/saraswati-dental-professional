@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn the 5 key warning signs that you may need a root canal treatment and what to expect during the procedure. Expert guide from Saraswati Dental Clinic, Lucknow.">
+  <title>5 Signs You Need a Root Canal — Saraswati Dental Clinic Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="mainHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2C14.5 2 12 4.5 11 7C10 9.5 10 12 10.5 14.5C11 17 12 19.5 13 22C14 24.5 15 27 15.5 29C16 31 16 32.5 17 33.5C17.5 34 18 34 18 34C18 34 18.5 34 19 33.5C20 32.5 20 31 20.5 29C21 27 22 24.5 23 22C24 19.5 25 17 25.5 14.5C26 12 26 9.5 25 7C24 4.5 21.5 2 18 2ZM18 12C16.34 12 15 10.66 15 9C15 7.34 16.34 6 18 6C19.66 6 21 7.34 21 9C21 10.66 19.66 12 18 12Z"/>
+        </svg>
+        <span class="logo-text">Saraswati Dental</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="btn btn-gold btn-open-modal">Book Appointment</a>
+    </div>
+  </div>
+
+  <!-- ========== BOOKING MODAL ========== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3>Book an Appointment</h3>
+      <p class="modal-subtitle">We'll confirm your slot within 2 hours.</p>
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="modalName">Full Name *</label>
+          <input type="text" id="modalName" placeholder="Your full name" required>
+          <span class="form-error-text">Please enter your name</span>
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone *</label>
+          <input type="tel" id="modalPhone" placeholder="+91 XXXXX XXXXX" required>
+          <span class="form-error-text">Please enter your phone number</span>
+        </div>
+        <div class="form-group">
+          <label for="modalTreatment">Treatment</label>
+          <select id="modalTreatment">
+            <option value="">Select a treatment</option>
+            <option value="General Dentistry">General Dentistry</option>
+            <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+            <option value="Root Canal Treatment">Root Canal Treatment</option>
+            <option value="Dental Implants">Dental Implants</option>
+            <option value="Braces & Aligners">Braces & Aligners</option>
+            <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modalDate">Preferred Date</label>
+            <input type="date" id="modalDate">
+          </div>
+          <div class="form-group">
+            <label for="modalTime">Preferred Time</label>
+            <select id="modalTime">
+              <option value="">Select time</option>
+              <option value="Morning">Morning</option>
+              <option value="Afternoon">Afternoon</option>
+              <option value="Evening">Evening</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modalMessage">Message</label>
+          <textarea id="modalMessage" placeholder="Tell us about your concern..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Request Appointment</button>
+      </form>
+      <div class="modal-success" style="display:none;">
+        <div class="success-icon">✓</div>
+        <h3>Thank You, <span class="success-name"></span>!</h3>
+        <p>We'll confirm your slot within 2 hours. Our team will call you shortly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="page-hero-content">
+      <h1>Blog</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <a href="blog.html">Blog</a>
+        <span class="separator">/</span>
+        <span>Root Canal Signs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG POST ========== -->
+  <div class="container">
+    <div class="blog-post-layout">
+
+      <!-- Main Content -->
+      <article class="blog-main">
+        <div class="blog-hero-image fade-in">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=80" alt="Root canal treatment" loading="lazy">
+        </div>
+        <div class="blog-meta">
+          <span class="blog-tag">Patient Guide</span>
+          <span class="read-time">🕐 5 min read</span>
+        </div>
+        <h1>5 Signs You Need a Root Canal (And What to Expect)</h1>
+        <p class="blog-author-date">By <span data-config="leadDoctor">Dr. Priya Srivastava</span> · March 28, 2026</p>
+
+        <div class="blog-content">
+          <p>A root canal might sound intimidating, but it's actually one of the most common and effective dental procedures — designed to save a damaged or infected tooth rather than remove it. The key is catching the problem early. Here are five signs that your tooth may need a root canal, and what you can expect if you do.</p>
+
+          <h2>1. Persistent, Throbbing Tooth Pain</h2>
+          <p>If you're experiencing a deep, persistent ache in one or more teeth — especially one that doesn't go away with over-the-counter painkillers — it could be a sign that the pulp (the living tissue inside your tooth) is infected or inflamed. This pain may radiate to your jaw, face, or other teeth.</p>
+          <p>Not all toothaches require root canals, but persistent throbbing pain that worsens over days is a red flag. Don't ignore it — early diagnosis can save both the tooth and your comfort.</p>
+          <p>At Saraswati Dental, we use digital X-rays and pulp vitality testing to determine the exact cause of your pain and whether root canal treatment is the right solution.</p>
+
+          <h2>2. Prolonged Sensitivity to Hot or Cold</h2>
+          <p>It's normal for teeth to briefly react to hot coffee or cold ice cream. But if the sensitivity lingers for more than a few seconds after removing the stimulus — or if it has become progressively worse over time — it often indicates nerve damage inside the tooth.</p>
+          <p>This lingering sensitivity means the nerves and blood vessels inside the pulp are compromised, and they may not be able to heal on their own. A root canal removes the damaged pulp, eliminates the sensitivity, and preserves the tooth structure.</p>
+          <p>If you've noticed that drinking chai has become painful, or biting into cold fruits triggers a sharp ache that lasts, it's time to get it checked.</p>
+
+          <h2>3. Swollen or Tender Gums</h2>
+          <p>Swelling in the gums near a painful tooth is a classic sign of infection. This may present as a small, pimple-like bump on the gum (called a fistula or gum boil), which can occasionally drain pus and leave an unpleasant taste in your mouth.</p>
+          <p>Gum swelling associated with a tooth infection is different from general gum disease. It's localised, often around a specific tooth, and may be accompanied by tenderness when you touch the area. If left untreated, the infection can spread to the jawbone and surrounding tissues.</p>
+          <p>Our endodontic specialist will assess the swelling, take X-rays, and determine whether the tooth's root is the source of the infection.</p>
+
+          <h2>4. Darkening or Discolouration of the Tooth</h2>
+          <p>A tooth that has turned grey, dark yellow, or blackish compared to its neighbours is often a sign of internal damage — either from trauma (like a sports injury years ago) or from decay that has reached the pulp chamber.</p>
+          <p>This discolouration occurs because the blood supply to the tooth has been disrupted, causing the internal tissue to deteriorate. While cosmetic solutions like veneers can mask the colour, a root canal addresses the root cause (literally) and prevents further damage.</p>
+          <p>Don't mistake this for surface staining from coffee or tobacco — internal discolouration affects the tooth from within and doesn't respond to whitening treatments.</p>
+
+          <h2>5. Pain When Chewing or Touching the Tooth</h2>
+          <p>If biting down on food or pressing on a specific tooth causes sharp pain, it may indicate that the ligaments around the root tip have become inflamed due to pulp death or infection. This is known as apical periodontitis.</p>
+          <p>You might also notice that the tooth feels slightly "raised" compared to others, or that chewing on one side of your mouth has become uncomfortable. This is your body signalling that there's a problem beneath the surface that needs professional attention.</p>
+          <p>At our clinic, we use advanced rotary endodontic instruments and apex locators to perform precise, painless root canal treatments — often completed in a single sitting.</p>
+
+          <blockquote>
+            "If you're experiencing any of these symptoms, don't wait — early treatment saves teeth. A damaged tooth treated with a root canal today can serve you well for decades to come."
+          </blockquote>
+
+          <h2>What to Expect During a Root Canal</h2>
+          <p>Modern root canal treatment is nothing like its old reputation. Here's what happens:</p>
+          <ol>
+            <li><strong>Anaesthesia:</strong> The area is numbed completely — you won't feel any pain during the procedure.</li>
+            <li><strong>Access & Cleaning:</strong> The dentist creates a small opening in the tooth, removes the infected pulp, and thoroughly cleans the canals.</li>
+            <li><strong>Filling:</strong> The cleaned canals are sealed with a biocompatible material to prevent re-infection.</li>
+            <li><strong>Restoration:</strong> A crown is placed over the tooth to protect it and restore full function.</li>
+          </ol>
+          <p>The entire process typically takes 45–90 minutes and most patients return to normal activity the same day.</p>
+        </div>
+
+        <div class="blog-cta">
+          <p>Experiencing any of these symptoms? Don't wait — book an appointment with our specialist today.</p>
+          <a href="#" class="btn btn-gold btn-open-modal">Book an Appointment</a>
+        </div>
+      </article>
+
+      <!-- Sidebar -->
+      <aside class="blog-sidebar">
+        <div class="sidebar-card author-card">
+          <h4>About the Author</h4>
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=200&q=80" alt="Dr. Priya Srivastava">
+          <span class="author-name" data-config="leadDoctor">Dr. Priya Srivastava</span>
+          <span class="author-qual" data-config="leadDoctorQual">BDS, MDS – Prosthodontics</span>
+        </div>
+
+        <div class="sidebar-card related-card">
+          <h4>Related Article</h4>
+          <a href="blog-post-2.html">
+            <div class="related-img">
+              <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=400&q=80" alt="Teeth whitening" loading="lazy">
+            </div>
+            <h5>Teeth Whitening at Home vs. Clinic: What Actually Works</h5>
+            <span class="learn-more-link">Read Article →</span>
+          </a>
+        </div>
+
+        <div class="sidebar-card gold-card">
+          <h4>Need Help?</h4>
+          <p>Book a consultation with our specialists today.</p>
+          <a href="#" class="btn btn-navy btn-open-modal">Book Appointment</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand" data-config="footerBrand">Saraswati Dental Clinic</span>
+          <p><span data-config="tagline">Precision Dentistry. Genuine Care.</span></p>
+          <p style="margin-top: 8px;">Lucknow's trusted destination for advanced, patient-first dental care since 2010.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">General Dentistry</a></li>
+            <li><a href="services.html">Cosmetic Dentistry</a></li>
+            <li><a href="services.html">Root Canal Treatment</a></li>
+            <li><a href="services.html">Dental Implants</a></li>
+            <li><a href="services.html">Braces & Aligners</a></li>
+            <li><a href="services.html">Pediatric Dentistry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📍</span>
+            <span data-config="address">456, Gomti Nagar, Lucknow, Uttar Pradesh - 226010</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">📞</span>
+            <a href="#" data-config-href="phone"><span data-config="phone">+91-XXXXXXXXXX</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">✉️</span>
+            <a href="#" data-config-href="email"><span data-config="email">hello@saraswatidental.in</span></a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-icon">💬</span>
+            <span>WhatsApp: <span data-config="phone">+91-XXXXXXXXXX</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-config="businessName">Saraswati Dental Clinic</span>. All rights reserved.</span>
+        <span>Designed by <a href="https://vixel.in" target="_blank" rel="noopener">Vixel.in</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
